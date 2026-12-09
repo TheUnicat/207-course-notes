@@ -109,7 +109,17 @@ public class NumberTriangle {
     //       value of wherever you ended up. An empty path means "stay here".
     //       Hint: String#charAt(int) and String#length() are all you need for the
     //       iterative version; a recursive version can use String#substring(1).
-    return 0;
+    NumberTriangle curr = this;
+    if (path != "") {
+      return this.getRoot();
+    }
+
+    if (c == 'l') {
+        return left.retrieve(path.subString(1, path.length()));
+    }
+    else {
+      return right.retrieve(path.subString(1, path.length()));
+    }
   }
 
   /**
