@@ -25,6 +25,7 @@ import javax.swing.SwingUtilities;
  */
 public class RegistrationForm {
 
+
   /**
    * Builds the form panel. Change the layout here — the components you need are
    * all present, but they are arranged in a single row rather than stacked.

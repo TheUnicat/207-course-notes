@@ -16,7 +16,7 @@ public class Robot {
 
   /** This Robot's own id (0 for the first Robot made, 1 for the next, ...). */
   private final int id;
-
+=
   /** This Robot's own name. */
   private final String name;
 
@@ -31,6 +31,7 @@ public class Robot {
     //       first Robot gets id 0); then increase count by 1.
     this.id = 0;
     this.name = null;
+    Robot.count = Robot.count + 1;
   }
 
   /**
@@ -39,8 +40,7 @@ public class Robot {
    * @return the shared Robot count
    */
   public static int getCount() {
-    // TODO
-    return 0;
+    return Robot.count;
   }
 
   /**
@@ -49,8 +49,7 @@ public class Robot {
    * @return this Robot's id
    */
   public int getId() {
-    // TODO
-    return 0;
+    return this.id;
   }
 
   /**
@@ -60,6 +59,6 @@ public class Robot {
    */
   public String getName() {
     // TODO
-    return null;
+    return this.name;
   }
 }
