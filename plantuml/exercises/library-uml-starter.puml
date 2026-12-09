@@ -27,6 +27,59 @@ abstract class Item {
   + getCatalogueNumber() : String
 }
 
+class Book {
+  - title : String
+  - catalogueNumber : String
+  - loanPeriod: int
+  + getTitle() : String
+  + getCatalogueNumber() : String
+}
+
+class DVD {
+  - title : String
+  - catalogueNumber : String
+  - loanPeriod: int
+  + getTitle() : String
+  + getCatalogueNumber() : String
+}
+
+interface Borrowable { 
+  - loanPeriod: int
+}
+
+class Human {
+  - name: String
+  + hello() : String
+}
+
+class Librarian {
+  - name: String
+  + hello() : String
+  + checkoutBook(Book book) : void
+}
+
+class Member {
+  - name: String
+  - holds : Array<Hold>
+  + hello() : String
+  + borrowBook(Book) : void
+}
+
+class Hold {
+  - item : Borrowable
+  - member : Member
+}
+
+'   Parent    <|-- Child    ' generalization: Child extends Parent
+'   Interface <|.. Class    ' realization:    Class implements Interface
+
+Human <|-- Librarian
+Human <|-- Member
+Item <|-- Book
+Item <|-- DVD
+Borrowable <|.. Book
+Borrowable <|.. DVD
+
 ' TODO: add boxes for Book and DVD. What differs between them — a whole class,
 '       or just the value of a loan-period field?
 
